@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Formularios</title>
+    <style>
+        body{
+            background-color: steelblue;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .Iniciar{
+            width: 700px;
+            background-color: white;
+            margin: auto;
+            padding: 15px;
+            border: 2px solid;
+            border-radius: 15px;
+            box-shadow: 3px 15px 20px rgb(189, 39, 144);
+        }
+        form .Cuenta label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight:bold;
+        }
+        form .Cuenta input{
+            width: 96%;
+            padding: 15px;
+            margin-bottom: 15px;
+            font-size: 15px;
+            border: 3px solid darkcyan;
+            border-radius: 9px;
+        }
+        .OlContrasenia {
+           text-align: right;
+           margin-top: 10px; 
+        }
+        .OlContrasenia a {
+            color: blue;
+        }
+        form .BtAcceder{
+            background-color: darkcyan ;
+        }
+        .Comentarios{
+            width: 700px;
+            background-color: white;
+            margin: auto;
+            padding: 15px;
+            border: 2px solid;
+            border-radius: 15px;
+            box-shadow: 3px 15px 20px rgb(189, 39, 144);
+        }
+
+        h1{
+            text-align: center;
+            color: darkcyan;
+            font-size: 40px;
+        }
+        .Description p{
+            text-align: center;
+            color: darkcyan;
+
+        }
+        form .Campos label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight:bold;
+        }
+        form .Campos input{
+            width: 96%;
+            padding: 15px;
+            margin-bottom: 15px;
+            font-size: 15px;
+            border: 3px solid darkcyan;
+            border-radius: 9px;
+        }
+        form .Campos textarea{
+            width: 97%;
+            padding-top: 9px;
+            font-size: 15px;
+            resize: vertical;
+            min-height: 100px;
+            border: 3px solid darkcyan;
+            border-radius: 9px ;
+            font-family: Arial, Helvetica, sans-serif ;
+            padding: 10px;
+        }
+        button{
+            background-color: aquamarine;
+            border: 0px;
+            border-radius: 15px;
+            width: 100px;
+            height: 50px;
+            margin-left: 100px;
+            margin-right: 100px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        form .Buttons{
+            text-align: center;
+            margin-top: 10px; 
+        }
+    </style>
+</head>
+<body>
+   <main>
+    <section class="Iniciar">
+        <h1>Inciar seccion</h1>
+        <form action="/ingresar">
+            <div class="Cuenta">
+                <label for="Username">Username:</label>
+                <input type="text" id="Username" name="Username" placeholder="Digite username" required>
+            </div>
+            <div class="Cuenta">
+                <label for="Password">Password:</label>
+                <input type="password" id="Password" name="Password" placeholder="Digite password"> 
+            </div>
+            <div class="OlContrasenia">
+                <p><a href="#">¿Olvidaste tu contrasenia?</a></p>
+            </div>
+            <div class="Buttons">
+               <button class="BtAcceder">Acceder</button> 
+            </div>
+        </form>
+    </section>
+    <section class="Comentarios">
+        <h1>Contactenos</h1>
+        <div class="Description">
+            <p><strong>Tienes alguna pregunta o inquietud?</strong> Completa este formulario y nos ondremos en contacto <u>lo mas pronto posible.</u></p>
+        </div>
+        <form action="/enviar" method="post">
+            <div class="Campos">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="Nombre" name="nombre" placeholder="Digite nombre" required>
+            </div>
+            <div class="Campos">
+                <label for="email">Email:</label>
+                <input type="email" id="Email" name="email" placeholder="Digite email" required>
+            </div>
+            <div class="Campos">
+                <label for="Tel">Tel:</label>
+                <input type="tel" id="Telefono" name="Tel" placeholder="Digite numero de telefono" required>
+            </div>
+            <div class="Campos">
+                <label for="Quejas">Quejas y reclamos:</label>
+                <textarea name="Quejas" id="Quejas" placeholder="Dejar queja o reclamo" required></textarea>
+            </div>
+            <div class="Buttons">
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+            </div>
+        </form>
+    </section>
+   </main> 
+</body>
+</html>
